@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1F6F4A">
+<title>UseItUp: Food Expiry Tracker</title>
+<meta name="description" content="Track food expiry dates and use it before it goes bad.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A5%9B%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app" tabindex="-1"></div>
+<noscript><p style="padding:1rem">UseItUp needs JavaScript. Please enable it and reload.</p></noscript>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg"><p id="dlg-msg"></p><div class="row"><button class="btn ghost" id="dlg-no">Cancel</button><button class="btn danger" id="dlg-yes">Confirm</button></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>
